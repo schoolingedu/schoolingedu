@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://waliurrahm194984.github.io/schoolingedu/sitemap.xml
